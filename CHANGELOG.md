@@ -4,6 +4,21 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [20fc160] - 2026-12-31 11:07:28 IST
+
+- **Progression**: `0ecdb2b` --> `f269493` --> `20fc160`
+- **Old Commit Hash**: `0ecdb2b` (changelog commit: `f269493`)
+- **New Commit Hash**: `20fc160`
+- **Timestamp (IST)**: `2026-12-31 11:07:28 IST`
+- **Commit Message**: `docs: add M1 app shell screenshot`
+
+### Progression Summary
+Captured the real M1 app shell screenshot in assets/screenshots/01-app-shell.png.
+Confirmed the Public Transit Route Notes Home, Favorites, and Settings navigation shell.
+Recorded the screenshot checkpoint in the progression history.
+
+---
+
 ## [0ecdb2b] - 2026-12-31 11:04:00 IST
 
 - **Progression**: `a366847` --> `0cb5ed1` --> `0ecdb2b`
