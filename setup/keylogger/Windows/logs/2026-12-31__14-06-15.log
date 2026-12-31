@@ -29,3 +29,7 @@ git_commit_[LSHIFT]'[BACKSPACE]-m_[LSHIFT]'delete_route_feature[LSHIFT]'
 git_push
 add_a_favourire_[BACKSPACE][BACKSPACE][BACKSPACE]te_option_that_allows_user_to_mark_impoor[BACKSPACE][BACKSPACE]rtra[BACKSPACE][BACKSPACE]ant_routes_and_view_them_separately
 git_add_,[BACKSPACE].
+git_commit_-m_[LSHIFT]'favorite_option[LSHIFT]'
+f[BACKSPACE]git_push
+create_a[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]create_a_route_history_page_showing_recently_viewed_routes_with_date_and_time
+git_add_.
