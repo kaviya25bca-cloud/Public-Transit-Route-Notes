@@ -25,3 +25,7 @@ git_commit_[LSHIFT]'[BACKSPACE]-,[BACKSPACE]m_[LSHIFT]'route_feature[LSHIFT]'
 git_push
 implement_a_delete_route_feature_with_a_confirmation_dialogue_[BACKSPACE][BACKSPACE][BACKSPACE]_before_deleting_saved_route_information
 git_add_.
+git_commit_[LSHIFT]'[BACKSPACE]-m_[LSHIFT]'delete_route_feature[LSHIFT]'
+git_push
+add_a_favourire_[BACKSPACE][BACKSPACE][BACKSPACE]te_option_that_allows_user_to_mark_impoor[BACKSPACE][BACKSPACE]rtra[BACKSPACE][BACKSPACE]ant_routes_and_view_them_separately
+git_add_,[BACKSPACE].
