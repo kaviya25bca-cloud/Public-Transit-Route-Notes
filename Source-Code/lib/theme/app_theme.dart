@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 abstract final class AppTheme {
-  static const seed = Color(0xFF177B86);
+  static const seed = Color(0xFF1D5D88);
 
   static ThemeData get light => ThemeData(
         useMaterial3: true,
