@@ -4,6 +4,21 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0ecdb2b] - 2026-12-31 11:04:00 IST
+
+- **Progression**: `a366847` --> `0cb5ed1` --> `0ecdb2b`
+- **Old Commit Hash**: `a366847` (changelog commit: `0cb5ed1`)
+- **New Commit Hash**: `0ecdb2b`
+- **Timestamp (IST)**: `2026-12-31 11:04:00 IST`
+- **Commit Message**: `feat(ui): add app shell and route notes structure`
+
+### Progression Summary
+Replaced the rainwater template with the Public Transit Route Notes shell.
+Added Home, Favorites, and Settings navigation with light, dark, and system themes.
+Updated package, Android, web metadata, dependencies, and the shell widget test.
+
+---
+
 ## [a366847] - 2026-12-31 10:58:28 IST
 
 - **Progression**: `a95a8d8` --> `a366847`
