@@ -17,3 +17,7 @@ git_commit_-m[LSHIFT]_[LSHIFT]'i[BACKSPACE]search_feature[LSHIFT]'
 git_push
 create_a_detailed_route_view_dsh[BACKSPACE][BACKSPACE][BACKSPACE]showing_starti_g[BACKSPACE][BACKSPACE]ng_location_[BACKSPACE],s[BACKSPACE]destination_or_route_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE],transport_type,stops_and_transher[BACKSPACE][BACKSPACE][BACKSPACE]fer_ina[BACKSPACE]structions
 h[BACKSPACE]gir[BACKSPACE]t_add_.
+git_commit_-m_[LSHIFT]'route_view[LSHIFT]'
+git_push
+add_an_edit_route_feature_that_allows_users_to_iupdare[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]update_previously_saved_ru[BACKSPACE]oute_information
+git_add_.
