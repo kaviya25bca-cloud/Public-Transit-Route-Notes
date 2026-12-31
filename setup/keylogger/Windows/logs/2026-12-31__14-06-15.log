@@ -21,3 +21,7 @@ git_commit_-m_[LSHIFT]'route_view[LSHIFT]'
 git_push
 add_an_edit_route_feature_that_allows_users_to_iupdare[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]update_previously_saved_ru[BACKSPACE]oute_information
 git_add_.
+git_commit_[LSHIFT]'[BACKSPACE]-,[BACKSPACE]m_[LSHIFT]'route_feature[LSHIFT]'
+git_push
+implement_a_delete_route_feature_with_a_confirmation_dialogue_[BACKSPACE][BACKSPACE][BACKSPACE]_before_deleting_saved_route_information
+git_add_.
