@@ -4,6 +4,21 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4b86c2e] - 2026-12-31 11:11:14 IST
+
+- **Progression**: `20fc160` --> `e55055e` --> `4b86c2e`
+- **Old Commit Hash**: `20fc160` (changelog commit: `e55055e`)
+- **New Commit Hash**: `4b86c2e`
+- **Timestamp (IST)**: `2026-12-31 11:11:14 IST`
+- **Commit Message**: `feat(data): add offline route repository`
+
+### Progression Summary
+Added TransitRoute and TransitStop models with JSON serialization.
+Implemented shared-preferences seed storage and the offline route repository.
+Updated the dashboard data card and added route repository tests and screenshot.
+
+---
+
 ## [20fc160] - 2026-12-31 11:07:28 IST
 
 - **Progression**: `0ecdb2b` --> `f269493` --> `20fc160`
