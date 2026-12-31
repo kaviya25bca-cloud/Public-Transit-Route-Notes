@@ -31,3 +31,7 @@ git_add_.
 git_commit_-m[LSHIFT]'[BACKSPACE]_[LSHIFT]'dashboard[LSHIFT]'
 create_an_addroute_[LEFT][LEFT][LEFT][LEFT][LEFT][LEFT]_[RIGHT][RIGHT][RIGHT][RIGHT][RIGHT]_page_ehen_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]where_users_can_enter_startiung_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]ng_location,destination_and_route_name
 git_add_.
+git_commit_-m_[LSHIFT]'route_page[LSHIFT]'
+git_push
+add_r[BACKSPACE]transport_selection_p[BACKSPACE]options_including_bus,train_and_metro_with_attractive_icons_and_selectable_cards
+git_add_.
