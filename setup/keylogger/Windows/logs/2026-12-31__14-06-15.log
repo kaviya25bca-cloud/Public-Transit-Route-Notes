@@ -33,3 +33,8 @@ git_commit_-m_[LSHIFT]'favorite_option[LSHIFT]'
 f[BACKSPACE]git_push
 create_a[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]create_a_route_history_page_showing_recently_viewed_routes_with_date_and_time
 git_add_.
+git_commit_[LSHIFT]'[BACKSPACE]-m_[LSHIFT]'history_pagr[BACKSPACE]e[LSHIFT]'
+git_push
+create_a_user_historty_[BACKSPACE][BACKSPACE][BACKSPACE]y_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]profile_page_dispalying_name
+git_add_,[BACKSPACE].
+
