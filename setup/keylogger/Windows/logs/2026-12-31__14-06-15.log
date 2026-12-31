@@ -43,3 +43,7 @@ git_commit_-m_[LSHIFT]'name[LSHIFT]'
 git_push
 [LCONTROL][LSHIFT]Ph[BACKSPACE]create_a_user_profile_page_displaying_email,profile_editing_option_and_layout_by[BACKSPACE]utton
 git_add_,[BACKSPACE].
+git_commit_-m_[LSHIFT]'profile_editing[LSHIFT]'
+git_push
+imporo[BACKSPACE][BACKSPACE][BACKSPACE]rove_the_complte[BACKSPACE][BACKSPACE]ete_application_[LSHIFT]UI_with_consistent_colours
+git_add_.
