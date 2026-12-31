@@ -35,3 +35,10 @@ git_commit_-m_[LSHIFT]'route_page[LSHIFT]'
 git_push
 add_r[BACKSPACE]transport_selection_p[BACKSPACE]options_including_bus,train_and_metro_with_attractive_icons_and_selectable_cards
 git_add_.
+h[BACKSPACE]git_commit_-m_[LSHIFT]'selecy[BACKSPACE]tion_option[LSHIFT]'
+git_push
+create__a_transfer_details_page_where_users_cab_++[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]n_add_changing_bus_stops,trai_[BACKSPACE]n_stations_and_transfer_instructions
+git_add_,[BACKSPACE].
+git_commit_-m_[LSHIFT];'[BACKSPACE][BACKSPACE][LSHIFT]'transg[BACKSPACE]fer_deat[BACKSPACE][BACKSPACE]tails[LSHIFT]'
+go[BACKSPACE]itn[BACKSPACE]_push_
+allow_y[BACKSPACE]users_to_add_mi[BACKSPACE]ultiple_stops_between_the_starting_location_and_destination_and_save_stop_descriptions
