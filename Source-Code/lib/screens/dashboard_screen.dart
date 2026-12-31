@@ -1,7 +1,19 @@
 import 'package:material_ui/material_ui.dart';
 
-class DashboardScreen extends StatelessWidget {
+import '../models/transit_route.dart';
+import '../services/route_repository.dart';
+
+class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});
+
+  @override
+  State<DashboardScreen> createState() => _DashboardScreenState();
+}
+
+class _DashboardScreenState extends State<DashboardScreen> {
+  final RouteRepository _repository = RouteRepository();
+  late final Future<List<TransitRoute>> _routesFuture =
+      _repository.loadRoutes();
 
   @override
   Widget build(BuildContext context) {
@@ -35,6 +47,28 @@ class DashboardScreen extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+          const SizedBox(height: 18),
+          FutureBuilder<List<TransitRoute>>(
+            future: _routesFuture,
+            builder: (context, snapshot) {
+              final count = snapshot.data?.length ?? 0;
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(
+                    backgroundColor: colors.primaryContainer,
+                    foregroundColor: colors.onPrimaryContainer,
+                    child: const Icon(Icons.route),
+                  ),
+                  title: Text('$count saved routes'),
+                  subtitle: Text(
+                    snapshot.hasData
+                        ? 'Available offline on this device'
+                        : 'Loading saved routes',
+                  ),
+                ),
+              );
+            },
           ),
         ],
       ),
