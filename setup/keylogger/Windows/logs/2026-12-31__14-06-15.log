@@ -38,3 +38,8 @@ git_push
 create_a_user_historty_[BACKSPACE][BACKSPACE][BACKSPACE]y_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]profile_page_dispalying_name
 git_add_,[BACKSPACE].
 
+git_commit_-m_[LSHIFT]'name[LSHIFT]'
+
+git_push
+[LCONTROL][LSHIFT]Ph[BACKSPACE]create_a_user_profile_page_displaying_email,profile_editing_option_and_layout_by[BACKSPACE]utton
+git_add_,[BACKSPACE].
