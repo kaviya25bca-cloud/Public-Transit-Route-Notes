@@ -13,3 +13,7 @@ git_commit_-m_[LSHIFT]'save_d[BACKSPACE][BACKSPACE]d_route[LSHIFT]'
 git_push
 implementr_[BACKSPACE][BACKSPACE]_a_search_featue_[BACKSPACE][BACKSPACE]re_to_find_saved_routes_using_starting_location,destination_or_route_name
 git_add_.
+git_commit_-m[LSHIFT]_[LSHIFT]'i[BACKSPACE]search_feature[LSHIFT]'
+git_push
+create_a_detailed_route_view_dsh[BACKSPACE][BACKSPACE][BACKSPACE]showing_starti_g[BACKSPACE][BACKSPACE]ng_location_[BACKSPACE],s[BACKSPACE]destination_or_route_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE],transport_type,stops_and_transher[BACKSPACE][BACKSPACE][BACKSPACE]fer_ina[BACKSPACE]structions
+h[BACKSPACE]gir[BACKSPACE]t_add_.
